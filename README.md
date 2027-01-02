@@ -10,7 +10,7 @@ This is Real-time data engineering project that simulates Social Media Posts, st
 - Apache Spark Structured Streaming
 - TextBlob
 - PostgreSQL
-- Docker
+- Docker 
 
 ## Project Status
 
@@ -19,3 +19,4 @@ This is Real-time data engineering project that simulates Social Media Posts, st
 ## Objective
 
 To build an end-to-end streaming analytics pipeline that demonstrates real-time data ingestion, processing, sentiment analysis, and storage.
+

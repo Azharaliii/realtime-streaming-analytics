@@ -20,3 +20,8 @@ __pycache__/
 .DS_Store
 Thumbs.db
 !.env.example
+checkpoints/
+audit.txt
+*.backup*.py
+compose-backup.yaml
+/spark_processor.py
